@@ -5184,7 +5184,7 @@
     "dependencies": {
         "dayjs": "1.8.14",
         "iconv-lite": "0.4.24",
-        "lodash-es": "4.17.11",
+        "lodash-es": "4.18.1",
         "vsls": "0.3.1291"
     },
     "devDependencies": {
